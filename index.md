@@ -21,6 +21,7 @@ We'll be at NeurIPS 2026 to present: <br>+ [SuperActivators: Only the Tail of th
 
 *Undergraduates/masters students*: If you are a UPenn student and are interested in doing independent machine learning research, then I would recommend (1) take CIS 5200 (2) read this [blog post](https://www.alextamkin.com/essays/tips-for-new-researchers), and (3) fill out [this form](https://forms.gle/AXx3JfKCEsLPC6Wx5). We will be in touch if there is a good fit. I strongly recommend undergraduates take [CIS 3333 Mathematics for Machine Learning](https://www.cis.upenn.edu/~exwong/moml/), which will prepare you for the mathematics behind ML research. If you're interested in doing advanced research or graduate coursework in AI/machine learning but have taken only the core math requirements of the CS degree, then this course is for you. If you are not at UPenn, I do not currently have opportunities for external students. 
 
+<!--
 ### Recent News
 + July '25: I gave talks on the following topics at ICML workshops: Safety alignment at the [DIG-BUGS Workshop](https://icml2025digbugs.github.io/), Rule-following theory for principled steering at the [MOSS Workshop](https://sites.google.com/view/moss2025), and Certified explanations for experts at the [Actionable Interpretability Workshop](https://actionable-interpretability.github.io/)
 + June '25: Our paper, ["The FIX Benchmark: Extracting Features Interpretable to eXperts"](https://brachiolab.github.io/fix/) was accepted to DMLR 2025. 
@@ -43,8 +44,7 @@ We'll be at NeurIPS 2026 to present: <br>+ [SuperActivators: Only the Tail of th
 + Jan '23: I am teaching CIS 5200 Machine Learning with [Surbhi Goel](https://www.surbhigoel.com/)
 + July '22: I am creating a new course on [debugging the ML pipeline]({{ site.baseurl }}{% link debugml.md %}) for the Fall 2022 semester 
 + May '22: I will be moving to UPenn CIS as an Assistant Professor starting Fall 2022
-
-<!-- 
+ 
 + March '22: I am on the organizing committee for the ICML 2022 [Workshop on New Frontiers in Adversarial Machine Learning](https://advml-frontier.github.io/)
 + March '22: Our paper "Certified Patch Robustness via Smoothed Vision Transformers" was accepted at CVPR 2022
 + January '22: Our paper "Missingness Bias in Model Debugging" was accepted at ICLR 2022 
